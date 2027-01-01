@@ -1,7 +1,7 @@
 
 # SQL Data Warehouse Project
 
-A data warehouse built using Medallion Architecture, following the Data With Baraa tutorial.
+A data warehouse built using Medallion Architecture
 
 ## Architecture
 - **Bronze:** raw data loaded as it is from CRM and ERP CSV files
